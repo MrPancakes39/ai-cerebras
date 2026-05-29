@@ -11,7 +11,15 @@
     "tanstack",
     "typescript"
   ],
+  "homepage": "https://github.com/MrPancakes39/ai-cerebras#readme",
+  "bugs": {
+    "url": "https://github.com/MrPancakes39/ai-cerebras/issues"
+  },
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MrPancakes39/ai-cerebras.git"
+  },
   "files": [
     "dist",
     "src"
