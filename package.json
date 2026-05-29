@@ -40,6 +40,9 @@
   },
   "scripts": {
     "build": "vite build",
+    "changeset": "changeset",
+    "changeset:publish": "changeset publish",
+    "changeset:version": "changeset version",
     "clean": "premove ./build ./dist ./coverage",
     "format": "oxfmt --write .",
     "format:check": "oxfmt --check .",
@@ -53,6 +56,7 @@
     "test:types": "tsc"
   },
   "devDependencies": {
+    "@changesets/cli": "^2.31.0",
     "@tanstack/ai": "^0.22.1",
     "@tanstack/vite-config": "^0.5.2",
     "@types/node": "^25.9.1",
