@@ -4,8 +4,6 @@ Cerebras adapter for [TanStack AI](https://tanstack.com/ai).
 
 This package is an early community adapter setup. The adapter runtime APIs are not implemented yet.
 
-Repository: <https://github.com/MrPancakes39/ai-cerebras>
-
 ## Installation
 
 ```sh
@@ -33,4 +31,4 @@ Adapter implementation will be added in a future change following the [TanStack 
 
 ## License
 
-MIT
+[MIT](./LICENSE.md)
