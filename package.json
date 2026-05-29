@@ -1,0 +1,63 @@
+{
+  "name": "@mrpancakes39/ai-cerebras",
+  "version": "0.0.0",
+  "description": "Cerebras adapter for TanStack AI.",
+  "keywords": [
+    "adapter",
+    "ai",
+    "cerebras",
+    "chat",
+    "llm",
+    "tanstack",
+    "typescript"
+  ],
+  "license": "MIT",
+  "files": [
+    "dist",
+    "src"
+  ],
+  "type": "module",
+  "sideEffects": false,
+  "module": "./dist/esm/index.js",
+  "types": "./dist/esm/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/esm/index.d.ts",
+      "import": "./dist/esm/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "vite build",
+    "clean": "premove ./build ./dist ./coverage",
+    "format": "oxfmt --write .",
+    "format:check": "oxfmt --check .",
+    "lint": "oxlint .",
+    "lint:fix": "oxlint . --fix",
+    "test": "pnpm run test:ci",
+    "test:build": "pnpm run build && publint --strict",
+    "test:ci": "pnpm run format:check && pnpm run lint && pnpm run test:types && pnpm run test:lib && pnpm run test:build",
+    "test:lib": "vitest run --passWithNoTests",
+    "test:lib:dev": "vitest --passWithNoTests",
+    "test:types": "tsc"
+  },
+  "devDependencies": {
+    "@tanstack/ai": "^0.22.1",
+    "@tanstack/vite-config": "^0.5.2",
+    "@types/node": "^25.9.1",
+    "@vitest/coverage-v8": "^4.1.7",
+    "oxfmt": "^0.52.0",
+    "oxlint": "^1.67.0",
+    "premove": "^4.0.0",
+    "publint": "^0.3.21",
+    "typescript": "^6.0.3",
+    "vite": "^8.0.14",
+    "vitest": "^4.1.7"
+  },
+  "peerDependencies": {
+    "@tanstack/ai": "^0.22.1"
+  }
+}
